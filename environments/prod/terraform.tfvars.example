@@ -1,0 +1,8 @@
+# Multi-Region Production Variables Example
+subscription_id      = "00000000-0000-0000-0000-000000000000"
+india_location       = "centralindia"
+usa_location         = "eastus"
+india_vnet_cidr      = ["10.10.0.0/16"]
+usa_vnet_cidr        = ["10.20.0.0/16"]
+enable_vpn_gateway   = true
+enable_waf_prevention = true
